@@ -1,0 +1,30 @@
+# Secrets et configuration locale : ne jamais publier
+.env
+.env.*
+!.env.example
+
+# Dépendances (réinstallées par composer install)
+/vendor/
+
+# Fichiers générés à l'exécution
+/writable/cache/*
+/writable/logs/*
+/writable/session/*
+/writable/uploads/*
+/writable/debugbar/*
+!/writable/*/.gitkeep
+
+# Fichiers envoyés par les utilisateurs
+/public/uploads/avatars/*
+/public/uploads/works/*
+!/public/uploads/*/.gitkeep
+
+# Verrou de l'installateur
+/writable/installed.lock
+
+# Système / éditeurs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log

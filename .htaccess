@@ -1,0 +1,9 @@
+# À la racine du projet : redirige tout vers public/ (utile si l'hébergeur ne permet pas de changer le dossier racine).
+Options -Indexes
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(app|writable|database|tools|vendor|system)(/|$) - [F,L]
+    RewriteRule ^\.env - [F,L]
+    RewriteCond %{REQUEST_URI} !(^|/)public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>

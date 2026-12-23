@@ -1,0 +1,197 @@
+/* Ekié-e — mode sombre. Activé par html[data-theme=dark] (bouton lune/soleil de l'en-tête, choix mémorisé).
+   Partie 1 : réglages de base écrits à la main. Partie 2 : couleurs claires des feuilles existantes
+   converties automatiquement (outil gen_dark.py, à relancer si app.css ou admin.css changent). */
+html[data-theme=dark]{color-scheme:dark;--paper:#0E1626;--ink:#E6ECF5;--muted:#9AA8BD;--line:#26344D;--mist:#18233A;--blue-l:#1A2D4D;--sh:0 10px 30px -12px rgba(0,0,0,.6)}
+html[data-theme=dark] body{background:var(--paper);color:var(--ink)}
+:where(html[data-theme=dark]) :is(h1,h2,h3,h4){color:#DCE7F8}
+:where(html[data-theme=dark]) a{color:#7FB2F5}
+html[data-theme=dark] ::placeholder{color:#6F7E95}
+html[data-theme=dark] .brand img{background:rgba(255,255,255,.94);border-radius:12px;padding:2px 6px}
+html[data-theme=dark] .admin-ui{--bg:#0B1322;--card:#131D2F;--sh-1:0 1px 2px rgba(0,0,0,.4),0 6px 18px -8px rgba(0,0,0,.6)}
+html[data-theme=dark] .adm-kicker,html[data-theme=dark] .rank-pill{color:#FFA06B}
+html[data-theme=dark] .chart .dot{stroke:#131D2F}
+html[data-theme=dark] img:not(.brand img){filter:brightness(.92)}
+/* Interrupteur de thème */
+.theme-btn{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;border:2px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer;font-size:1.1rem;transition:transform .25s,background .2s}
+.theme-btn:hover{transform:rotate(-15deg) scale(1.06)}
+.theme-btn .t-sun{display:none}html[data-theme=dark] .theme-btn .t-sun{display:inline}html[data-theme=dark] .theme-btn .t-moon{display:none}
+.menu .theme-btn{display:none}
+html[data-theme=dark] .btn-ghost{border-color:#7FB2F5;color:#7FB2F5}
+html[data-theme=dark] .btn-ghost:hover{background:#1A2D4D}
+html[data-theme=dark] .footer{background:#070D18}
+.mm-theme .t-sun{display:none}html[data-theme=dark] .mm-theme .t-sun{display:inline}html[data-theme=dark] .mm-theme .t-moon{display:none}
+.brand{flex:none}
+@media(max-width:560px){.nav-right>.theme-btn{display:none}}
+/* depuis app.css */
+:where(html[data-theme=dark]) a{color:#7FB2F5}
+:where(html[data-theme=dark]) h1,:where(html[data-theme=dark]) h2,:where(html[data-theme=dark]) h3,:where(html[data-theme=dark]) h4{color:#BFD2F1}
+:where(html[data-theme=dark]) .btn-ghost{color:#7FB2F5}
+:where(html[data-theme=dark]) .btn-light{background:#131D2F;color:#BFD2F1}
+:where(html[data-theme=dark]) .btn-danger{background:#131D2F}
+:where(html[data-theme=dark]) .nav{background:rgba(19,29,47,.88)}
+:where(html[data-theme=dark]) .nav-links a:hover{color:#7FB2F5}
+:where(html[data-theme=dark]) .menu{background:#131D2F}
+:where(html[data-theme=dark]) .hero{background:linear-gradient(180deg,#131D2F 0%,#18233A 100%)}
+:where(html[data-theme=dark]) .slide-title{color:#BFD2F1}
+:where(html[data-theme=dark]) .round{background:#131D2F;color:#7FB2F5}
+:where(html[data-theme=dark]) .jobchip{background:#131D2F}
+:where(html[data-theme=dark]) .jobchip:hover{background:#2B1E15}
+:where(html[data-theme=dark]) .finder{background:#131D2F}
+:where(html[data-theme=dark]) .field>span{color:#BFD2F1}
+:where(html[data-theme=dark]) input,:where(html[data-theme=dark]) select,:where(html[data-theme=dark]) textarea{background:#131D2F}
+:where(html[data-theme=dark]) .phone{background:#131D2F}
+:where(html[data-theme=dark]) .phone b{color:#BFD2F1}
+:where(html[data-theme=dark]) .seg input:checked+span{background:#2B1E15}
+:where(html[data-theme=dark]) .card{background:#131D2F}
+:where(html[data-theme=dark]) .callout{background:#2B1E15}
+:where(html[data-theme=dark]) .callout.warn{background:#2B2512}
+:where(html[data-theme=dark]) .step{background:#131D2F}
+:where(html[data-theme=dark]) .cat{background:#131D2F}
+:where(html[data-theme=dark]) .cat:hover .cat-ico{background:#3A2617}
+:where(html[data-theme=dark]) .pcard{background:#131D2F}
+:where(html[data-theme=dark]) .avatar{border:3px solid #131D2F}
+:where(html[data-theme=dark]) .chip{background:#131D2F}
+:where(html[data-theme=dark]) .chip.ok{background:#13291F}
+:where(html[data-theme=dark]) .chip.live{background:#13291F}
+:where(html[data-theme=dark]) .chip.sos{background:#2B1E15;border-color:#4A2E1A}
+:where(html[data-theme=dark]) .tag{color:#BFD2F1}
+:where(html[data-theme=dark]) .rung-bar i{background:#131D2F}
+:where(html[data-theme=dark]) .rung b{color:#BFD2F1}
+:where(html[data-theme=dark]) .plan{background:#131D2F}
+:where(html[data-theme=dark]) .plan .price{color:#7FB2F5}
+:where(html[data-theme=dark]) .plan-opt span{background:#131D2F}
+:where(html[data-theme=dark]) .plan-opt em{color:#7FB2F5}
+:where(html[data-theme=dark]) .plan-opt input:checked+span{background:#2B1E15}
+:where(html[data-theme=dark]) .total b{color:#BFD2F1}
+:where(html[data-theme=dark]) .quote{background:#131D2F}
+:where(html[data-theme=dark]) .quote p{color:#BFD2F1}
+:where(html[data-theme=dark]) .pf-head{background:linear-gradient(135deg,var(--blue-l),#2B1E15)}
+:where(html[data-theme=dark]) .contact-card{background:#131D2F}
+:where(html[data-theme=dark]) .agree legend{color:#BFD2F1}
+:where(html[data-theme=dark]) .radio:has(input:checked){background:#2B1E15}
+:where(html[data-theme=dark]) .lightbox button{background:#131D2F}
+:where(html[data-theme=dark]) .list-item{background:#131D2F}
+:where(html[data-theme=dark]) .list-item.unread{background:#2B1E15}
+:where(html[data-theme=dark]) .table th{color:#BFD2F1}
+:where(html[data-theme=dark]) .big{color:#BFD2F1}
+:where(html[data-theme=dark]) .ring b{background:#131D2F}
+:where(html[data-theme=dark]) .chat{background:#131D2F}
+:where(html[data-theme=dark]) .agree-banner{color:#BFD2F1}
+:where(html[data-theme=dark]) .sign-box{background:#2B1E15}
+:where(html[data-theme=dark]) .msg{background:#131D2F}
+:where(html[data-theme=dark]) .review-box{background:#2B1E15}
+:where(html[data-theme=dark]) .install-bar{background:#131D2F}
+:where(html[data-theme=dark]) .cur-dot{box-shadow:0 0 0 2px #131D2F}
+:where(html[data-theme=dark]) .tabbar{background:rgba(19,29,47,.96)}
+:where(html[data-theme=dark]) .scrollbar b{background:#131D2F}
+:where(html[data-theme=dark]) .splash{background:#131D2F}
+:where(html[data-theme=dark]) .consent-card{background:#131D2F}
+:where(html[data-theme=dark]) .sw{background:#33425D}
+:where(html[data-theme=dark]) .sw::after{background:#131D2F}
+:where(html[data-theme=dark]) .typer{color:#BFD2F1}
+:where(html[data-theme=dark]) .job-badge{background:#131D2F}
+:where(html[data-theme=dark]) .tile{background:rgba(19,29,47,.07)}
+:where(html[data-theme=dark]) .tile:hover{background:rgba(19,29,47,.14)}
+:where(html[data-theme=dark]) .t-ico{background:rgba(19,29,47,.14)}
+:where(html[data-theme=dark]) .hbar b{color:#BFD2F1}
+:where(html[data-theme=dark]) .d-n{fill:#BFD2F1}
+:where(html[data-theme=dark]) .rip{background:rgba(19,29,47,.45)}
+:where(html[data-theme=dark]) .sim-in{background:linear-gradient(135deg,#2B1E15,#1A2D4D)}
+:where(html[data-theme=dark]) .sim-range{color:#BFD2F1}
+:where(html[data-theme=dark]) #simRange{background:linear-gradient(90deg,var(--orange) var(--p,5%),#131D2F var(--p,5%))}
+:where(html[data-theme=dark]) #simRange::-webkit-slider-thumb{background:#131D2F}
+:where(html[data-theme=dark]) #simRange::-moz-range-thumb{background:#131D2F}
+:where(html[data-theme=dark]) .pin{background:#131D2F;color:#BFD2F1}
+:where(html[data-theme=dark]) .sim-card{background:#131D2F}
+:where(html[data-theme=dark]) .sim-card b{color:#BFD2F1}
+:where(html[data-theme=dark]) .contract-promo{background:#131D2F}
+:where(html[data-theme=dark]) .dropzone.over{background:#2B1E15}
+:where(html[data-theme=dark]) .dz-item button{background:#131D2F}
+:where(html[data-theme=dark]) .term{background:#131D2F}
+:where(html[data-theme=dark]) .paper{background:#131D2F;color:#E6ECF5}
+:where(html[data-theme=dark]) .paper h3{color:#E6ECF5}
+:where(html[data-theme=dark]) .p-title{color:#E6ECF5}
+:where(html[data-theme=dark]) .paper .fill.filled{color:#7FB2F5}
+@media print{:where(html[data-theme=dark]) .paper .fill{color:#E6ECF5!important}}
+:where(html[data-theme=dark]) .nav-login{color:#BFD2F1}
+:where(html[data-theme=dark]) .btn-install{background:#2B1E15}
+:where(html[data-theme=dark]) .burger{background:#131D2F}
+:where(html[data-theme=dark]) .mmenu{background:rgba(19,29,47,.97)}
+:where(html[data-theme=dark]) .mmenu nav>a,:where(html[data-theme=dark]) .mmenu nav>button{color:#BFD2F1}
+:where(html[data-theme=dark]) .app-strip{background:linear-gradient(90deg,#2B1E15,#1A2D4D)}
+:where(html[data-theme=dark]) .phone-in{background:linear-gradient(180deg,#131D2F,#1A2D4D)}
+:where(html[data-theme=dark]) .ph-card{background:#131D2F}
+:where(html[data-theme=dark]) .ph-card span{background:#3A2617}
+:where(html[data-theme=dark]) .news-box{background:#131D2F}
+:where(html[data-theme=dark]) .clause{background:#18233A}
+:where(html[data-theme=dark]) .clause legend{color:#BFD2F1}
+:where(html[data-theme=dark]) .clause-text{background:#131D2F}
+:where(html[data-theme=dark]) .clause-q{color:#BFD2F1}
+:where(html[data-theme=dark]) .yn span{background:#131D2F}
+:where(html[data-theme=dark]) .yn input[value=yes]:checked+span{background:#13291F}
+:where(html[data-theme=dark]) .yn input[value=no]:checked+span{background:#2D1816}
+:where(html[data-theme=dark]) .plan-name{color:#BFD2F1}
+:where(html[data-theme=dark]) .cur-pick-fab{background:#131D2F}
+:where(html[data-theme=dark]) .cur-pick-panel{background:#131D2F}
+:where(html[data-theme=dark]) .cur-pick-panel>b{color:#BFD2F1}
+:where(html[data-theme=dark]) .cur-opt:has(input:checked){background:#2B1E15}
+:where(html[data-theme=dark]) .bot-fab-ico{background:#131D2F}
+:where(html[data-theme=dark]) .bot-dot{border:3px solid #131D2F}
+:where(html[data-theme=dark]) .bot-panel{background:#131D2F}
+:where(html[data-theme=dark]) .bot-av{background:#131D2F}
+:where(html[data-theme=dark]) .bot-x{background:rgba(19,29,47,.18)}
+:where(html[data-theme=dark]) .bmsg{background:#131D2F}
+:where(html[data-theme=dark]) .blink{background:#2B1E15}
+:where(html[data-theme=dark]) .bot-chips{background:#131D2F}
+:where(html[data-theme=dark]) .bot-chips button{background:#131D2F;color:#BFD2F1}
+:where(html[data-theme=dark]) .bot-chips button:hover{background:#2B1E15}
+:where(html[data-theme=dark]) .gw-pick legend{color:#BFD2F1}
+:where(html[data-theme=dark]) .gw-opt span{background:#131D2F}
+:where(html[data-theme=dark]) .gw-opt input:checked+span{background:#2B1E15}
+:where(html[data-theme=dark]) .sim-cities{color:#7FB2F5}
+:where(html[data-theme=dark]) .works-lock{background:#2B1E15}
+:where(html[data-theme=dark]) .other-prof{background:#2B1E15}
+:where(html[data-theme=dark]) .row-pending{background:#2B1E15}
+:where(html[data-theme=dark]) .pm-group h4{color:#BFD2F1}
+:where(html[data-theme=dark]) .pm-card>span{background:#131D2F}
+:where(html[data-theme=dark]) .pm-card input:checked+span{background:#2B1E15}
+:where(html[data-theme=dark]) .pm-opgrp{background:#131D2F}
+:where(html[data-theme=dark]) .menu .menu-btn:hover{background:var(--soft,#18233A)}
+:where(html[data-theme=dark]) .emoji-pick{background:#131D2F}
+:where(html[data-theme=dark]) .ep-tab{background:#131D2F}
+:where(html[data-theme=dark]) .ep-tab.on{background:#2B2215}
+:where(html[data-theme=dark]) .ep-grid button:hover,:where(html[data-theme=dark]) .ep-grid button:focus-visible{background:#18233A}
+:where(html[data-theme=dark]) .ep-sug{background:#2B2215}
+:where(html[data-theme=dark]) .chips-q .chip{background:#131D2F}
+:where(html[data-theme=dark]) .chips-q .chip:hover{background:#2B2215}
+:where(html[data-theme=dark]) .guest-link{background:#18233A;border:1px solid #24406A}
+:where(html[data-theme=dark]) .pw-eye:hover{color:#7FB2F5}
+:where(html[data-theme=dark]) .auth-login .card{background:rgba(19,29,47,.82)}
+:where(html[data-theme=dark][data-cursor=comet]) .cur-dot{background:radial-gradient(circle at 35% 35%,#131D2F 0,#FFC48C 35%,#FC7438 70%,#D3580B 100%)}
+:where(html[data-theme=dark]) .push-ask{background:#131D2F;color:#E6ECF5}
+/* depuis admin.css */
+:where(html[data-theme=dark]) .admin-ui .adm-side a:hover{background:rgba(19,29,47,.07)}
+:where(html[data-theme=dark]) .kpi-delta.up{background:#13291F}
+:where(html[data-theme=dark]) .kpi-delta.down{background:#2D1816}
+:where(html[data-theme=dark]) .insights li{background:rgba(19,29,47,.07)}
+:where(html[data-theme=dark]) .insights li i{background:rgba(19,29,47,.14)}
+:where(html[data-theme=dark]) .chart .gl line{stroke:#26344D}
+:where(html[data-theme=dark]) .chart .axis text{fill:#8E9BB0}
+:where(html[data-theme=dark]) .chart .dot{stroke:#131D2F}
+:where(html[data-theme=dark]) .chart-empty{background:repeating-linear-gradient(135deg,#18233A 0 10px,#131D2F 10px 20px)}
+:where(html[data-theme=dark]) .chip.role-pro{background:#13291F;color:#6FD3A8}
+:where(html[data-theme=dark]) .chip.role-client{background:#1A2D4D;color:#7FB2F5}
+:where(html[data-theme=dark]) .chip.role-agent{background:#241B3D;color:#B9A2F5}
+:where(html[data-theme=dark]) .chip.role-admin{background:#2B1E15;color:#FFA06B}
+:where(html[data-theme=dark]) .admin-ui main .table-wrap{background:#131D2F}
+:where(html[data-theme=dark]) .admin-ui main .table th{background:#18233A;color:#9AA8BD}
+:where(html[data-theme=dark]) .admin-ui main .table tbody tr:hover{background:#18233A}
+:where(html[data-theme=dark]) .admin-ui main .finder{background:#131D2F}
+:where(html[data-theme=dark]) .rank-pill{background:#2B2512;color:#F2C46B}
+:where(html[data-theme=dark]) .status-pill{background:#131D2F}
+:where(html[data-theme=dark]) .prov-card{background:#131D2F}
+:where(html[data-theme=dark]) .prov-card:has(input:checked){background:#18233A}
+:where(html[data-theme=dark]) .prov-card em.ok{background:#13291F}
+:where(html[data-theme=dark]) .prov-card em.ko{background:#2B2512;color:#F2C46B}
+:where(html[data-theme=dark]) .test-result{background:#13291F;border:1px solid #1E4434}
+:where(html[data-theme=dark]) .test-result.ko{background:#2D1816;border-color:#4A2522}

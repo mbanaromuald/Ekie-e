@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /install/
+Disallow: /admin
+Disallow: /messages
+Disallow: /pro-area

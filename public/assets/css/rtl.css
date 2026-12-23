@@ -1,0 +1,77 @@
+/* Ekié-e — mise en page de droite à gauche (arabe). Généré à partir de app.css : les propriétés gauche/droite sont inversées. */
+[dir=rtl]{direction:rtl}
+html[lang=ar] body,html[lang=ar] button,html[lang=ar] input,html[lang=ar] select,html[lang=ar] textarea{font-family:'Noto Sans Arabic','Figtree',system-ui,sans-serif}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3,html[lang=ar] .h1,html[lang=ar] .h2,html[lang=ar] .h3,html[lang=ar] .hero-title{font-family:'Noto Naskh Arabic','Noto Sans Arabic',serif;letter-spacing:0}
+[dir=rtl] input[type=email],[dir=rtl] input[type=tel],[dir=rtl] input[type=password],[dir=rtl] input[type=url],[dir=rtl] input[inputmode=numeric],[dir=rtl] input[name=phone],[dir=rtl] input[name=identifier]{direction:ltr;text-align:right}
+[dir=rtl] .menu{left:auto;right:0}[dir=rtl] .menu.right{right:auto;left:0}
+[dir=rtl] .skip{right:-999px;left:auto}
+[dir=rtl] .skip:focus{right:8px;left:auto}
+[dir=rtl] .nav-links{margin-right:1.5rem;margin-left:0}
+[dir=rtl] .nav-links a::after{right:0;left:auto;left:100%;right:auto}
+[dir=rtl] .nav-links a:hover::after{left:0;right:auto}
+[dir=rtl] .nav-right{margin-right:auto;margin-left:0}
+[dir=rtl] .menu{right:0;left:auto}
+[dir=rtl] .menu.right{left:0;right:auto;right:auto;left:auto}
+[dir=rtl] .badge{left:-4px;right:auto}
+[dir=rtl] .hero-chart{right:0;left:auto;left:0;right:auto}
+[dir=rtl] .jobchip{right:0;left:auto;padding:.55rem .6rem .55rem 1rem}
+[dir=rtl] .pcard-cover .chip{right:10px;left:auto}
+[dir=rtl] .pcard-cover .chip+.chip{right:auto;left:auto;left:10px;right:auto}
+[dir=rtl] .tag{margin:0 0 .4rem .3rem}
+[dir=rtl] .rung-bar i{margin-right:-9px;margin-left:0}
+[dir=rtl] .cta::before{left:-60px;right:auto}
+[dir=rtl] .shot span{text-align:right}
+[dir=rtl] .shot-wrap form{left:6px;right:auto}
+[dir=rtl] .lightbox button{left:18px;right:auto}
+[dir=rtl] .table th,[dir=rtl] .table td{text-align:right}
+[dir=rtl] .msg time{text-align:left}
+[dir=rtl] .install-bar{right:.8rem;left:auto;left:.8rem;right:auto}
+[dir=rtl] .cur-dot,[dir=rtl] .cur-ring{right:0;left:auto}
+[dir=rtl] .cur-dot{margin:-7px -7px 0 0}
+[dir=rtl] .cur-ring{margin:-20px -20px 0 0}
+[dir=rtl] .cur-ring.link{margin:-31px -31px 0 0}
+[dir=rtl] .cur-ring.label{margin:-43px -43px 0 0}
+[dir=rtl] .cur-ring.text{margin:-15px -2px 0 0}
+@media(max-width:760px){[dir=rtl] .tabbar{right:0;left:auto;left:0;right:auto}[dir=rtl] .tabbar .badge{left:24%;right:auto}}
+[dir=rtl] .scrollbar{right:0;left:auto;left:0;right:auto}
+[dir=rtl] .scrollbar b{right:0;left:auto;margin-right:-6px;margin-left:0}
+[dir=rtl] .sw::after{right:3px;left:auto}
+[dir=rtl] .hero::before{left:-8%;right:auto}
+[dir=rtl] .caret{margin-right:3px;margin-left:0}
+[dir=rtl] .counter-s{margin-right:.3rem;margin-left:0}
+[dir=rtl] .chips-tip{left:0;right:auto}
+[dir=rtl] .job-badge{left:-14px;right:auto}
+[dir=rtl] .hbar b{text-align:left}
+[dir=rtl] .steps-line{right:0;left:auto;left:0;right:auto}
+[dir=rtl] .sim-pins{margin:.6rem 0 0 17px}
+[dir=rtl] .dz-item span{right:4px;left:auto}
+[dir=rtl] .dz-item button{left:4px;right:auto}
+[dir=rtl] .paper ul{padding-right:1.2rem;padding-left:0}
+@media print{[dir=rtl] .paper{right:0;left:auto}}
+[dir=rtl] .hp{right:-9999px;left:auto}
+[dir=rtl] .nav-links{margin-right:.8rem;margin-left:0}
+[dir=rtl] .btn-install .pulse{left:-3px;right:auto}
+[dir=rtl] .user-btn .badge{left:-6px;right:auto}
+[dir=rtl] .menu .badge.on{margin-right:auto;margin-left:0}
+[dir=rtl] .burger i{right:10px;left:auto;left:10px;right:auto}
+[dir=rtl] .mmenu{right:0;left:auto;left:0;right:auto}
+[dir=rtl] .mmenu nav>a,[dir=rtl] .mmenu nav>button{text-align:right}
+@media(max-width:1080px){[dir=rtl] .brand{margin-left:auto;margin-right:0}}
+[dir=rtl] .modal-x{left:14px;right:auto}
+[dir=rtl] .ih-steps{padding-right:0;padding-left:0}
+[dir=rtl] .footer .linklike{text-align:right}
+[dir=rtl] .total-v{text-align:left}
+[dir=rtl] .cur-tool{right:0;left:auto}
+[dir=rtl] html[data-cursor=pencil] .cur-ring.link,[dir=rtl] html[data-cursor=needle] .cur-ring.link{margin:-23px -23px 0 0}
+[dir=rtl] .cur-pick{right:14px;left:auto}
+[dir=rtl] .cur-pick-panel{right:0;left:auto}
+[dir=rtl] .bot{left:14px;right:auto}
+[dir=rtl] .bot-fab{padding:.4rem .4rem .4rem .5rem}
+[dir=rtl] .bot.tip .bot-fab-tip,[dir=rtl] .bot-fab:hover .bot-fab-tip{padding:0 .3rem 0 .8rem}
+[dir=rtl] .bot-dot{left:-2px;right:auto}
+[dir=rtl] .bot-panel{left:0;right:auto}
+[dir=rtl] .bot-x{margin-right:auto;margin-left:0}
+@media(max-width:760px){[dir=rtl] .bot{left:10px;right:auto}[dir=rtl] .install-bar{left:76px;right:auto}}
+[dir=rtl] .menu .menu-btn{text-align:right}
+[dir=rtl] .toast.notify{border-right:5px solid var(--orange);border-left:0}
+[dir=rtl] .toast.alert{border-right:5px solid #D92D20;border-left:0}
